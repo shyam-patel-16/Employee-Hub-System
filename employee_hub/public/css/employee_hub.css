@@ -1,0 +1,14 @@
+.status-approved {
+    background: #28a745;
+    color: white;
+}
+
+.status-pending {
+    background: #ffc107;
+    color: black;
+}
+
+.status-rejected {
+    background: #dc3545;
+    color: white;
+}

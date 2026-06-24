@@ -5,6 +5,33 @@ app_description = "Ems"
 app_email = "shyampatel0016@gmail.com"
 app_license = "mit"
 
+
+
+
+fixtures = [
+    "Custom Field",
+    "Property Setter",
+    "Workflow",
+    "Role"
+]
+
+
+app_include_css = "/assets/employee_hub/css/employee_hub.css"
+
+app_include_js = "/assets/employee_hub/js/employee_hub.js"
+
+fixtures = [
+    "Custom Field",
+    "Property Setter",
+    "Workflow",
+    "Role"
+]
+
+doc_events = {
+    "Employee": {
+        "before_save": "employee_hub.events.employee.before_save"
+    }
+}
 # Apps
 # ------------------
 
